@@ -1,0 +1,5 @@
+This folder contains the dataset files supplied for the assignment.
+Do not rename files: src/config.py refers to the filenames exactly.
+The open-box TestCase2 prototype currently compares BG_00_TestImage*.webp
+against BG_00 (1).webp. The CAD mask used for that view is
+Mask_00_00 (1).bmp and the component map is 0000.json.
