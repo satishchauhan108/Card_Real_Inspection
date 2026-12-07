@@ -16,7 +16,7 @@
   "cad_image": "FG_00 (1).webp",
   "mask_image": "Mask_00_00 (1).bmp",
   "json_file": "0000.json",
-  "created_at": "2026-12-07T19:06:45",
+  "created_at": "2026-12-07T19:21:35",
   "scope_note": "This first prototype checks five front-facing fastener groups against the supplied golden real photograph. ABSENT means the expected local fastener evidence is missing in this controlled photo comparison; it is not proof of a missing physical part in every camera view. The current calibration is specific to this camera view.",
   "registered_front_face_homography": [
     [
